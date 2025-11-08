@@ -1,0 +1,97 @@
+.messages {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1em 1em;
+}
+
+.sentMessage {
+  background-color: cadetblue;
+  align-self: flex-end;
+}
+
+.receivedMessage {
+  background-color: whitesmoke;
+  align-self: flex-start;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+.list {
+  display: flex;
+  gap: 0.25em;
+  flex-direction: column;
+  justify-content: end;
+  list-style-type: none;
+  width: 100%;
+  height: 85vh;
+  overflow-y: hidden;
+  border-radius: 1em;
+  border: 0.2em solid black;
+  background-color: bisque;
+  padding: 0.25em 0.25em;
+}
+
+.message {
+  font-size: 1.1em;
+  padding: 0.35em;
+  border-radius: 0.35em;
+  border: 1px solid gray;
+  display: inline;
+  max-width: 25em;
+}
+
+.badge {
+  display: none;
+}
+
+.receivedMessage + .receiverBadge,
+.sentMessage + .userBadge,
+.badge:first-child {
+  display: block;
+}
+
+.receiverBadge,
+.userBadge {
+  color: black;
+  filter: opacity(0.7);
+}
+
+.receiverBadge {
+  align-self: flex-end;
+}
+
+.userBadge {
+  align-self: flex-start;
+}
+
+.list > div {
+  align-self: center;
+}
+
+.inputForm {
+  display: flex;
+  gap: 0.25em;
+  width: 100%;
+}
+
+.inputForm > input,
+input > button {
+  border-radius: 0.5em;
+  border: 0.2em solid black;
+}
+
+.inputForm > input {
+  height: 3em;
+  padding: 0.5em;
+  flex-grow: 12;
+  font-size: 0.9em;
+}
+
+.inputForm > button {
+  flex-grow: 1;
+}

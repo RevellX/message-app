@@ -1,0 +1,24 @@
+.loginForm {
+  display: flex;
+  align-self: center;
+  flex-direction: column;
+  align-items: center;
+  padding: 3em 0;
+}
+
+.wrapper {
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  align-items: center;
+  border: 0.2em solid var(--text-dark);
+  border-radius: 1em;
+  background-color: var(--light);
+}
+
+.wrapper > input {
+  padding: 0.5em;
+  border-radius: 0.5em;
+  border: 0.1em solid var(--text-dark);
+}

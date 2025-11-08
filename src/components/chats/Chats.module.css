@@ -1,0 +1,44 @@
+.chats {
+  display: flex;
+  flex-direction: column;
+  padding: 1em;
+  gap: 1em;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+.title > span {
+  font-size: 1.5em;
+}
+
+.list {
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5em;
+}
+
+.list > a {
+  cursor: pointer;
+}
+
+.list > span,
+.list > a {
+  padding: 0.25em;
+  border: 1px solid gray;
+  border-radius: 0.2em;
+  background-color: var(--light-darker);
+  text-align: center;
+  width: 16em;
+}
+
+.list > a:hover {
+  filter: brightness(0.8);
+}
